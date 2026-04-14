@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iron Pulse Gym</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">&#9889;</span> Iron<span class="logo-accent">Pulse</span>
+      </div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="#workouts">Workouts</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-sub">Welcome to Iron Pulse Gym</p>
+      <h1 class="hero-title">Transform<br/>Your Body</h1>
+      <p class="hero-tagline">Push beyond limits. Build strength. Become unstoppable.</p>
+      <a href="#plans" class="btn btn-primary">Join Now</a>
+      <a href="#about" class="btn btn-outline">Learn More</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">1200+</span>
+        <span class="stat-label">Members</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">15+</span>
+        <span class="stat-label">Trainers</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">10+</span>
+        <span class="stat-label">Years</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Who We Are</p>
+        <h2 class="section-title">Built for Champions</h2>
+        <p class="section-desc">Iron Pulse Gym is more than a fitness center — it's a community where ordinary people achieve extraordinary results. Our state-of-the-art facility is designed to challenge and inspire you every single day.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">&#127947;</div>
+          <h3>Expert Trainers</h3>
+          <p>Our certified coaches create personalized plans that match your fitness level and goals, ensuring safe and effective progress.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#9881;</div>
+          <h3>Premium Equipment</h3>
+          <p>Train with the latest machines and free weights in a clean, spacious environment designed for maximum performance.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">&#127803;</div>
+          <h3>Diet & Nutrition</h3>
+          <p>Fuel your transformation with custom meal plans crafted by our in-house nutritionists, tailored to your body and goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS SECTION -->
+  <section class="plans" id="plans">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Pricing</p>
+        <h2 class="section-title">Choose Your Plan</h2>
+        <p class="section-desc">Flexible membership options for every stage of your fitness journey.</p>
+      </div>
+      <div class="plans-grid">
+        <div class="plan-card">
+          <div class="plan-header">
+            <h3>Basic</h3>
+            <div class="plan-price"><span class="currency">&#8377;</span>999<span class="period">/mo</span></div>
+          </div>
+          <ul class="plan-features">
+            <li>&#10003; Gym Floor Access</li>
+            <li>&#10003; Locker Room</li>
+            <li>&#10003; 1 Group Class/Week</li>
+            <li>&#10003; Fitness Assessment</li>
+            <li class="unavail">&#10007; Personal Trainer</li>
+            <li class="unavail">&#10007; Diet Consultation</li>
+            <li class="unavail">&#10007; 24/7 Access</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">Get Started</a>
+        </div>
+
+        <div class="plan-card plan-popular">
+          <div class="popular-badge">Most Popular</div>
+          <div class="plan-header">
+            <h3>Standard</h3>
+            <div class="plan-price"><span class="currency">&#8377;</span>1999<span class="period">/mo</span></div>
+          </div>
+          <ul class="plan-features">
+            <li>&#10003; Gym Floor Access</li>
+            <li>&#10003; Locker Room</li>
+            <li>&#10003; Unlimited Group Classes</li>
+            <li>&#10003; Fitness Assessment</li>
+            <li>&#10003; 2 Personal Sessions/Month</li>
+            <li>&#10003; Diet Consultation</li>
+            <li class="unavail">&#10007; 24/7 Access</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-block">Get Started</a>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-header">
+            <h3>Premium</h3>
+            <div class="plan-price"><span class="currency">&#8377;</span>3499<span class="period">/mo</span></div>
+          </div>
+          <ul class="plan-features">
+            <li>&#10003; Gym Floor Access</li>
+            <li>&#10003; Locker Room</li>
+            <li>&#10003; Unlimited Group Classes</li>
+            <li>&#10003; Fitness Assessment</li>
+            <li>&#10003; Unlimited Personal Training</li>
+            <li>&#10003; Diet &amp; Nutrition Plan</li>
+            <li>&#10003; 24/7 Access</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-block">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKOUTS SECTION -->
+  <section class="workouts" id="workouts">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Training</p>
+        <h2 class="section-title">Our Workout Programs</h2>
+        <p class="section-desc">Explore our diverse range of training styles led by industry-certified professionals.</p>
+      </div>
+      <div class="workouts-grid">
+        <div class="workout-card">
+          <div class="workout-img cardio-bg">
+            <div class="workout-overlay">
+              <span class="workout-emoji">&#128293;</span>
+            </div>
+          </div>
+          <div class="workout-info">
+            <h3>Cardio Blast</h3>
+            <p>High-intensity sessions to torch calories and boost cardiovascular endurance.</p>
+            <span class="workout-tag">Beginner Friendly</span>
+          </div>
+        </div>
+
+        <div class="workout-card">
+          <div class="workout-img strength-bg">
+            <div class="workout-overlay">
+              <span class="workout-emoji">&#128170;</span>
+            </div>
+          </div>
+          <div class="workout-info">
+            <h3>Strength Training</h3>
+            <p>Build lean muscle and increase power with progressive resistance training.</p>
+            <span class="workout-tag">Intermediate</span>
+          </div>
+        </div>
+
+        <div class="workout-card">
+          <div class="workout-img crossfit-bg">
+            <div class="workout-overlay">
+              <span class="workout-emoji">&#9889;</span>
+            </div>
+          </div>
+          <div class="workout-info">
+            <h3>CrossFit</h3>
+            <p>Functional movements at high intensity for full-body conditioning and agility.</p>
+            <span class="workout-tag">Advanced</span>
+          </div>
+        </div>
+
+        <div class="workout-card">
+          <div class="workout-img yoga-bg">
+            <div class="workout-overlay">
+              <span class="workout-emoji">&#129504;</span>
+            </div>
+          </div>
+          <div class="workout-info">
+            <h3>Power Yoga</h3>
+            <p>Improve flexibility, balance, and mental focus through dynamic yoga flows.</p>
+            <span class="workout-tag">All Levels</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Get In Touch</p>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-desc">Ready to start your journey? Reach out and we'll get back to you within 24 hours.</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="info-item">
+            <span class="info-icon">&#128205;</span>
+            <div>
+              <h4>Location</h4>
+              <p>42 Fitness Street, Pune, Maharashtra 411001</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">&#128222;</span>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">&#9993;</span>
+            <div>
+              <h4>Email</h4>
+              <p>hello@ironpulsegym.com</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">&#128336;</span>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon–Sat: 5 AM – 11 PM<br/>Sunday: 6 AM – 9 PM</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="How can we help?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell us about your fitness goals..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message &#10148;</button>
+          <p class="form-success" id="form-success">&#10003; Message sent! We'll contact you soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-icon">&#9889;</span> Iron<span class="logo-accent">Pulse</span>
+          </div>
+          <p>Built for those who refuse to quit. Your transformation starts the moment you walk through our doors.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#plans">Plans</a></li>
+            <li><a href="#workouts">Workouts</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#workouts">Cardio Blast</a></li>
+            <li><a href="#workouts">Strength Training</a></li>
+            <li><a href="#workouts">CrossFit</a></li>
+            <li><a href="#workouts">Power Yoga</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Instagram">&#128247;</a>
+            <a href="#" class="social-btn" aria-label="Facebook">&#128100;</a>
+            <a href="#" class="social-btn" aria-label="YouTube">&#127909;</a>
+            <a href="#" class="social-btn" aria-label="Twitter">&#128038;</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 IronPulse Gym. All rights reserved. | Designed with &#10084; for college assignment.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
